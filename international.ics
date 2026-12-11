@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Running Calendar//2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2027 Running - International
+REFRESH-INTERVAL;VALUE=DURATION:PT24H
+BEGIN:VEVENT
+UID:e9c9cccf-d7c9-526f-8187-7faf0b3b7bb3@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[CHECK] REGISTRATION opens: NYC Marathon drawing
+LOCATION:Online
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.nyr
+ r.org/tcsnycmarathon\nDate reference: https://runworld.run/race-calendar/?
+ lang=en
+URL:https://www.nyrr.org/tcsnycmarathon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61352c2f-4a38-564e-bea8-319c92fef779@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:[CHECK] REGISTRATION closes: NYC Marathon drawing
+LOCATION:Online
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.nyr
+ r.org/tcsnycmarathon\nDate reference: https://runworld.run/race-calendar/?
+ lang=en
+URL:https://www.nyrr.org/tcsnycmarathon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f173fe4-9166-5a09-af06-05c8539629b0@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:[CHECK] BALLOT results: NYC Marathon
+LOCATION:Online
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.nyr
+ r.org/tcsnycmarathon\nDate reference: https://runworld.run/race-calendar/?
+ lang=en
+URL:https://www.nyrr.org/tcsnycmarathon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5f589ed-1ec9-5df3-a0fd-84d362e19b49@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:[CHECK] Tokyo Marathon
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.mar
+ athon.tokyo/en/\nDate reference: https://runworld.run/race-calendar/?lang=
+ en
+URL:https://www.marathon.tokyo/en/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01714700-a836-56e4-9241-39034f908a7c@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:[CHECK] Boston Marathon
+LOCATION:Boston\, USA
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.baa
+ .org/\nDate reference: https://runworld.run/race-calendar/?lang=en
+URL:https://www.baa.org/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:39272da6-4f83-5248-98e6-ff6382154c62@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:[CHECK] London Marathon
+LOCATION:London\, UK
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.lon
+ donmarathonevents.co.uk/\nDate reference: https://runworld.run/race-calend
+ ar/?lang=en
+URL:https://www.londonmarathonevents.co.uk/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:950d69aa-a80e-5faa-b1b7-051f049f4f6b@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:[CHECK] Cape Town Marathon
+LOCATION:Cape Town\, South Africa
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://capetow
+ nmarathon.com/\nDate reference: https://runworld.run/race-calendar/?lang=e
+ n
+URL:https://capetownmarathon.com/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b8cbdaa-bda7-5229-8ef0-9e61009baae5@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:[CHECK] Sydney Marathon
+LOCATION:Sydney\, Australia
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://sydneym
+ arathon.com/\nDate reference: https://runworld.run/race-calendar/?lang=en
+URL:https://sydneymarathon.com/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4076e67-be32-5142-a5e6-eff5e964782c@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:[CHECK] Berlin Marathon
+LOCATION:Berlin\, Germany
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.bmw
+ -berlin-marathon.com/en/\nDate reference: https://runworld.run/race-calend
+ ar/?lang=en
+URL:https://www.bmw-berlin-marathon.com/en/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d71e35bd-8e89-58a8-9e2f-2305d8c0b5af@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:[CHECK] Chicago Marathon
+LOCATION:Chicago\, USA
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.chi
+ cagomarathon.com/\nDate reference: https://runworld.run/race-calendar/?lan
+ g=en
+URL:https://www.chicagomarathon.com/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f80b67a8-8559-546a-aaa7-8c0c63328945@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:[CHECK] New York City Marathon
+LOCATION:New York\, USA
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.nyr
+ r.org/tcsnycmarathon\nDate reference: https://runworld.run/race-calendar/?
+ lang=en
+URL:https://www.nyrr.org/tcsnycmarathon
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70746347-d7ec-5018-ad37-0b7f3dc1022f@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[CHECK] REGISTRATION deadline: selected Chicago runners
+LOCATION:Online
+DESCRIPTION:Reported confirmed — secondary source\; verify official site\
+ nCheck registration and start time before travel.\nSource: https://www.chi
+ cagomarathon.com/\nDate reference: https://runworld.run/race-calendar/?lan
+ g=en
+URL:https://www.chicagomarathon.com/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

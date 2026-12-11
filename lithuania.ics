@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Running Calendar//2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2027 Running - Lithuania
+REFRESH-INTERVAL;VALUE=DURATION:PT24H
+BEGIN:VEVENT
+UID:cb3dc4e6-1f91-5e6e-a342-bdd5a63a596f@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Pažadų bėgimas
+LOCATION:Kaunas
+DESCRIPTION:Confirmed — association calendar\nCheck registration and star
+ t time before travel.\nSource: https://www.lbma.lt/index.php?kalendorius=&
+ year=2027
+URL:https://www.lbma.lt/index.php?kalendorius=&year=2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed2cf1b-1d8a-55d5-b4cb-1400da8c63c0@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Gyvybės ir Mirties keliu
+LOCATION:Vilnius
+DESCRIPTION:Confirmed — association calendar\nCheck registration and star
+ t time before travel.\nSource: https://www.lbma.lt/index.php?kalendorius=&
+ year=2027
+URL:https://www.lbma.lt/index.php?kalendorius=&year=2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ab1a5b7-12b8-54f7-b3bc-0f41c02d8777@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:[CHECK] Kaunas Akropolis Marathon
+LOCATION:Kaunas
+DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
+ ration and start time before travel.\nSource: https://yourpace.lt/en/guide
+ s/running-events-in-vilnius/
+URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33c2c3a7-b622-5fd3-b3bd-53b1797895a4@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:SwampMan Backyard Ultra
+LOCATION:Alytus
+DESCRIPTION:Confirmed — association calendar\nCheck registration and star
+ t time before travel.\nSource: https://www.lbma.lt/index.php?kalendorius=&
+ year=2027
+URL:https://www.lbma.lt/index.php?kalendorius=&year=2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d05429ee-ccc8-5bde-ac07-867bcd0d0a6c@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[CHECK] Vilnius Trail Run
+LOCATION:Vilnius
+DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
+ ration and start time before travel.\nSource: https://yourpace.lt/en/guide
+ s/running-events-in-vilnius/
+URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d67827ab-e8c8-533e-bc67-6891216b9a21@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:[CHECK] Wings for Life World Run
+LOCATION:Vilnius
+DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
+ ration and start time before travel.\nSource: https://yourpace.lt/en/guide
+ s/running-events-in-vilnius/
+URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f1d4ae1-1400-52e2-b1cb-80f16b0567ee@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:[CHECK] If Vilnius Half Marathon
+LOCATION:Vilnius
+DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
+ ration and start time before travel.\nSource: https://yourpace.lt/en/guide
+ s/running-events-in-vilnius/
+URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f045d63d-47b5-57ea-ba2d-7326bcb6e3e9@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Birštono pusmaratonis and 10K
+LOCATION:Birštonas
+DESCRIPTION:Confirmed — association calendar\nCheck registration and star
+ t time before travel.\nSource: https://www.lbma.lt/index.php?kalendorius=&
+ year=2027
+URL:https://www.lbma.lt/index.php?kalendorius=&year=2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f98a529d-4082-58f8-ab1c-d54be479d101@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Gelgaudiškio TRAIL spalvų bėgimas
+LOCATION:Gelgaudiškis
+DESCRIPTION:Confirmed — association calendar\nCheck registration and star
+ t time before travel.\nSource: https://www.lbma.lt/index.php?kalendorius=&
+ year=2027
+URL:https://www.lbma.lt/index.php?kalendorius=&year=2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7576d655-1bff-5c6d-823a-1c9c1b8854f6@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:TEMPLE Kauno pusmaratonis
+LOCATION:Kaunas
+DESCRIPTION:Confirmed — association calendar\nCheck registration and star
+ t time before travel.\nSource: https://www.lbma.lt/index.php?kalendorius=&
+ year=2027
+URL:https://www.lbma.lt/index.php?kalendorius=&year=2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a594e722-49b6-5273-98ae-d6cdffde6842@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:[CHECK] Vilnius Marathon
+LOCATION:Vilnius
+DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
+ ration and start time before travel.\nSource: https://yourpace.lt/en/guide
+ s/running-events-in-vilnius/
+URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b167915-6908-5286-b4c2-ecca1f426b41@running-calendar
+DTSTAMP:20261211T110000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:[CHECK] Vilnius Christmas Run
+LOCATION:Vilnius
+DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
+ ration and start time before travel.\nSource: https://yourpace.lt/en/guide
+ s/running-events-in-vilnius/
+URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
