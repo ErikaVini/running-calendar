@@ -34,16 +34,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ab1a5b7-12b8-54f7-b3bc-0f41c02d8777@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:[CHECK] Kaunas Akropolis Marathon
+SUMMARY:Kaunas Akropolis Marathon
 LOCATION:Kaunas
-DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
- ration and start time before travel.\nSource: https://yourpace.lt/en/guide
- s/running-events-in-vilnius/
-URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
-STATUS:TENTATIVE
+DESCRIPTION:Official date confirmed\; registration open\; online deadline 2
+ 3 April 2027 subject to availability. Marathon and half start 08:30.\nVeri
+ fied 14 December 2026.\nSource: https://www.kaunasmarathon.lt/registration
+ /
+URL:https://www.kaunasmarathon.lt/registration/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -62,24 +63,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d05429ee-ccc8-5bde-ac07-867bcd0d0a6c@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:[CHECK] Vilnius Trail Run
+SUMMARY:Vilnius Trail Run
 LOCATION:Vilnius
-DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
- ration and start time before travel.\nSource: https://yourpace.lt/en/guide
- s/running-events-in-vilnius/
-URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
-STATUS:TENTATIVE
+DESCRIPTION:Official date confirmed\; online registration closes 27 April 2
+ 027 at 23:59 local time.\nVerified 14 December 2026.\nSource: https://www.
+ vilniustrailrun.lt/regulations
+URL:https://www.vilniustrailrun.lt/regulations
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d67827ab-e8c8-533e-bc67-6891216b9a21@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:[CHECK] Wings for Life World Run
+SUMMARY:[TBC] Wings for Life World Run
 LOCATION:Vilnius
 DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
  ration and start time before travel.\nSource: https://yourpace.lt/en/guide
@@ -90,10 +91,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2f1d4ae1-1400-52e2-b1cb-80f16b0567ee@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-SUMMARY:[CHECK] If Vilnius Half Marathon
+SUMMARY:[TBC] If Vilnius Half Marathon
 LOCATION:Vilnius
 DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
  ration and start time before travel.\nSource: https://yourpace.lt/en/guide
@@ -146,10 +147,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a594e722-49b6-5273-98ae-d6cdffde6842@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
-SUMMARY:[CHECK] Vilnius Marathon
+SUMMARY:Vilnius Marathon
+LOCATION:Vilnius
+DESCRIPTION:Official date confirmed\; exact programme pending.\nVerified 14
+  December 2026.\nSource: https://www.vilniausmaratonas.lt/en/informacija/n
+ uostatai/
+URL:https://www.vilniausmaratonas.lt/en/informacija/nuostatai/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b167915-6908-5286-b4c2-ecca1f426b41@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:[TBC] Vilnius Christmas Run
 LOCATION:Vilnius
 DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
  ration and start time before travel.\nSource: https://yourpace.lt/en/guide
@@ -159,17 +174,29 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1b167915-6908-5286-b4c2-ecca1f426b41@running-calendar
-DTSTAMP:20261211T110000Z
-DTSTART;VALUE=DATE:20271204
-DTEND;VALUE=DATE:20271205
-SUMMARY:[CHECK] Vilnius Christmas Run
-LOCATION:Vilnius
-DESCRIPTION:Reported organiser-confirmed — secondary source\nCheck regist
- ration and start time before travel.\nSource: https://yourpace.lt/en/guide
- s/running-events-in-vilnius/
-URL:https://yourpace.lt/en/guides/running-events-in-vilnius/
-STATUS:TENTATIVE
+UID:534b3cef-7ae3-5706-95b4-27697b42e0c5@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:REGISTRATION deadline: Kaunas Marathon
+LOCATION:Online
+DESCRIPTION:Online deadline subject to availability.\nSource: https://www.k
+ aunasmarathon.lt/page/faq
+URL:https://www.kaunasmarathon.lt/page/faq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69f5f6f2-bfad-528b-bead-575804f61c4c@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:REGISTRATION deadline: Vilnius Trail Run
+LOCATION:Online
+DESCRIPTION:Online registration closes at 23:59 local time.\nSource: https:
+ //www.vilniustrailrun.lt/regulations
+URL:https://www.vilniustrailrun.lt/regulations
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

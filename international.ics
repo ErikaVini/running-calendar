@@ -6,10 +6,10 @@ X-WR-CALNAME:2027 Running - International
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 BEGIN:VEVENT
 UID:e9c9cccf-d7c9-526f-8187-7faf0b3b7bb3@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:[CHECK] REGISTRATION opens: NYC Marathon drawing
+SUMMARY:[TBC] REGISTRATION opens: NYC Marathon drawing
 LOCATION:Online
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://www.nyr
@@ -21,10 +21,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:61352c2f-4a38-564e-bea8-319c92fef779@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:[CHECK] REGISTRATION closes: NYC Marathon drawing
+SUMMARY:[TBC] REGISTRATION closes: NYC Marathon drawing
 LOCATION:Online
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://www.nyr
@@ -36,10 +36,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9f173fe4-9166-5a09-af06-05c8539629b0@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:[CHECK] BALLOT results: NYC Marathon
+SUMMARY:[TBC] BALLOT results: NYC Marathon
 LOCATION:Online
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://www.nyr
@@ -51,10 +51,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f589ed-1ec9-5df3-a0fd-84d362e19b49@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:[CHECK] Tokyo Marathon
+SUMMARY:[TBC] Tokyo Marathon
 LOCATION:Tokyo\, Japan
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://www.mar
@@ -66,10 +66,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:01714700-a836-56e4-9241-39034f908a7c@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
-SUMMARY:[CHECK] Boston Marathon
+SUMMARY:[TBC] Boston Marathon
 LOCATION:Boston\, USA
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://www.baa
@@ -80,10 +80,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39272da6-4f83-5248-98e6-ff6382154c62@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:[CHECK] London Marathon
+SUMMARY:[TBC] London Marathon
 LOCATION:London\, UK
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://www.lon
@@ -95,10 +95,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:950d69aa-a80e-5faa-b1b7-051f049f4f6b@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:[CHECK] Cape Town Marathon
+SUMMARY:[TBC] Cape Town Marathon
 LOCATION:Cape Town\, South Africa
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://capetow
@@ -110,10 +110,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7b8cbdaa-bda7-5229-8ef0-9e61009baae5@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
-SUMMARY:[CHECK] Sydney Marathon
+SUMMARY:[TBC] Sydney Marathon
 LOCATION:Sydney\, Australia
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://sydneym
@@ -124,40 +124,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e4076e67-be32-5142-a5e6-eff5e964782c@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:[CHECK] Berlin Marathon
+SUMMARY:GENERALI Berlin Marathon
 LOCATION:Berlin\, Germany
-DESCRIPTION:Reported confirmed — secondary source\; verify official site\
- nCheck registration and start time before travel.\nSource: https://www.bmw
- -berlin-marathon.com/en/\nDate reference: https://runworld.run/race-calend
- ar/?lang=en
+DESCRIPTION:Official date confirmed\; renamed GENERALI BERLIN-MARATHON for 
+ 2027.\nVerified 14 December 2026.\nSource: https://www.bmw-berlin-marathon
+ .com/en/
 URL:https://www.bmw-berlin-marathon.com/en/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d71e35bd-8e89-58a8-9e2f-2305d8c0b5af@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
-SUMMARY:[CHECK] Chicago Marathon
+SUMMARY:Chicago Marathon
 LOCATION:Chicago\, USA
-DESCRIPTION:Reported confirmed — secondary source\; verify official site\
- nCheck registration and start time before travel.\nSource: https://www.chi
- cagomarathon.com/\nDate reference: https://runworld.run/race-calendar/?lan
- g=en
+DESCRIPTION:Official date confirmed\; general application closed\; charity 
+ and tour entries available.\nVerified 14 December 2026.\nSource: https://w
+ ww.chicagomarathon.com/
 URL:https://www.chicagomarathon.com/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f80b67a8-8559-546a-aaa7-8c0c63328945@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
-SUMMARY:[CHECK] New York City Marathon
+SUMMARY:[TBC] New York City Marathon
 LOCATION:New York\, USA
 DESCRIPTION:Reported confirmed — secondary source\; verify official site\
  nCheck registration and start time before travel.\nSource: https://www.nyr
@@ -169,16 +167,184 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70746347-d7ec-5018-ad37-0b7f3dc1022f@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:[CHECK] REGISTRATION deadline: selected Chicago runners
+SUMMARY:REGISTRATION deadline: selected Chicago runners
 LOCATION:Online
-DESCRIPTION:Reported confirmed — secondary source\; verify official site\
- nCheck registration and start time before travel.\nSource: https://www.chi
- cagomarathon.com/\nDate reference: https://runworld.run/race-calendar/?lan
- g=en
-URL:https://www.chicagomarathon.com/
+DESCRIPTION:Official deadline 15 December 2026 at 23:59 US Central time\; s
+ elected drawing applicants only.\nVerified 14 December 2026.\nSource: http
+ s://www.chicagomarathon.com/apply/
+URL:https://www.chicagomarathon.com/apply/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89914e23-21cf-586a-9edf-d491b11435a9@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:[TBC] Lisbon Half Marathon
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21f6885d-e2cb-533e-be1c-345c54e6d66c@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:[TBC] Prague Half Marathon
+LOCATION:Prague\, Czechia
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:949684f4-ace7-54f7-a04b-6c9925c939c7@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Berlin Half Marathon
+LOCATION:Berlin\, Germany
+DESCRIPTION:Official date confirmed\; standard entries full per SuperHalfs.
+ \nSource: https://www.generali-berliner-halbmarathon.de/en/registration/re
+ gistration-information
+URL:https://www.generali-berliner-halbmarathon.de/en/registration/registrat
+ ion-information
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c37ca97a-b72a-592b-a925-0c32a85a648f@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:[TBC] Copenhagen Half Marathon
+LOCATION:Copenhagen\, Denmark
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36072407-f15e-59d4-81bd-4a0fbd18fc9b@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:[TBC] Cardiff Half Marathon
+LOCATION:Cardiff\, UK
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b493cd1-9f34-5d98-834e-0be3d98e0762@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:[TBC] Valencia Half Marathon
+LOCATION:Valencia\, Spain
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c9dd8ab-5e2e-5b81-918b-3dbe3e630e78@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:[TBC] Naples Half Marathon
+LOCATION:Naples\, Italy
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0fb6ff4-05cc-51fb-bb61-c0586702f902@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:[TBC] Warsaw Half Marathon
+LOCATION:Warsaw\, Poland
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86fdc79f-8c8f-5a16-96a7-eed261120d58@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:[TBC] Belgrade Half Marathon
+LOCATION:Belgrade\, Serbia
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries open per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:78bdd78f-efc5-5380-8cd6-7d552054e7b1@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:[TBC] Vienna Half Marathon
+LOCATION:Vienna\, Austria
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc3fd0a7-3e98-5353-bcbc-0dcf18d3ecad@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:[TBC] Riga Half Marathon
+LOCATION:Riga\, Latvia
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries open per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89c840e8-3a23-5f06-99c0-944e67e45894@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:[TBC] Stockholm Half Marathon
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Series-listed date\; individual organiser confirmation pending.
+  Standard entries full per series status 14 December 2026.\nSource: https:
+ //www.superhalfs.com/en/faqs/
+URL:https://www.superhalfs.com/en/faqs/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

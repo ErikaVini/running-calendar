@@ -6,10 +6,10 @@ X-WR-CALNAME:2027 Running - Scotland
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 BEGIN:VEVENT
 UID:a31b2fc5-885c-566b-b3a4-0b2890abf56e@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:[CHECK] Scurry Around Vogrie Half Marathon
+SUMMARY:[TBC] Scurry Around Vogrie Half Marathon
 LOCATION:Gorebridge
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -20,10 +20,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a43fdbc0-75eb-566a-958f-2e101ce80277@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:[CHECK] Forfar Multi Terrain Half Marathon
+SUMMARY:[TBC] Forfar Multi Terrain Half Marathon
 LOCATION:Forfar
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -34,10 +34,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8336b6fb-f44c-5d85-b9b7-93b9a410fcbc@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:[CHECK] Innocent Half Marathon
+SUMMARY:[TBC] Innocent Half Marathon
 LOCATION:Edinburgh
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -48,10 +48,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:efd3a165-9b29-5039-8b4f-5349e1d6f847@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:[CHECK] Lossiemouth Half Marathon
+SUMMARY:[TBC] Lossiemouth Half Marathon
 LOCATION:Lossiemouth
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -62,10 +62,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a206e7f-e2b6-5aff-a0ae-afcf5601f47d@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:[CHECK] Paisley Half Marathon
+SUMMARY:[TBC] Paisley Half Marathon
 LOCATION:Paisley
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -76,10 +76,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0e67bf7c-d516-5002-a368-ecb500afa79a@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:[CHECK] Callander 10K
+SUMMARY:[TBC] Callander 10K
 LOCATION:Callander
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -104,10 +104,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4742b93d-3f1d-5935-bf91-40eb119e31d7@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:[CHECK] Alloa Half Marathon
+SUMMARY:[TBC] Alloa Half Marathon
 LOCATION:Alloa
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -118,10 +118,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:368a327d-3dd4-5bfd-87e3-4ddef17b0f49@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:[CHECK] 20 Along the Forth
+SUMMARY:[TBC] 20 Along the Forth
 LOCATION:Edinburgh
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -146,10 +146,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e7718fa-9f5d-54ca-adb9-2834c12bc8d2@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:[CHECK] Moray Marathon
+SUMMARY:[TBC] Moray Marathon
 LOCATION:Elgin
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -174,10 +174,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:77a2d038-ad63-573e-9ca4-bb61b62c209e@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:[CHECK] Barry Buddon FAST Half Marathon
+SUMMARY:[TBC] Barry Buddon FAST Half Marathon
 LOCATION:Carnoustie
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -188,10 +188,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38fa60c0-7ce0-5e21-bf29-269a1696c249@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:[CHECK] Tiree Half Marathon
+SUMMARY:[TBC] Tiree Half Marathon
 LOCATION:Tiree
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -230,10 +230,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac12d200-db40-5859-9e90-2c67755c1c8b@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:[CHECK] Penicuik Harriers 10K
+SUMMARY:[TBC] Penicuik Harriers 10K
 LOCATION:Penicuik
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -244,10 +244,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1510dae4-faa7-5d8e-b8fb-7b3f0661810c@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:[CHECK] Thornhill 10K
+SUMMARY:[TBC] Thornhill 10K
 LOCATION:Thornhill
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -258,10 +258,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef8c3c39-0c30-5189-8f41-369945b278f1@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:[CHECK] Cateran Trail Ultramarathon
+SUMMARY:[TBC] Cateran Trail Ultramarathon
 LOCATION:Spittal of Glenshee
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -272,10 +272,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d588bc7-6eb5-5a2c-8728-8bc9131f8f79@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-SUMMARY:[CHECK] Stirling Half Marathon
+SUMMARY:[TBC] Stirling Half Marathon
 LOCATION:Stirling
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -286,24 +286,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:06755066-8b99-59b1-a03e-ba9ff19947f2@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
-SUMMARY:[CHECK] Edinburgh Marathon Festival 10K
+SUMMARY:Edinburgh Marathon Festival 10K
 LOCATION:Edinburgh
-DESCRIPTION:Listed — not independently verified\nCheck registration and s
- tart time before travel.\nSource: https://www.edinburghmarathon.com/\nDate
-  reference: https://13milers.com/races/scotland
+DESCRIPTION:Official date confirmed\; start 09:00.\nVerified 14 December 20
+ 26.\nSource: https://www.edinburghmarathon.com/
 URL:https://www.edinburghmarathon.com/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:05b2ee3a-c32b-5862-b07c-79bb5f7ce452@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
-SUMMARY:[CHECK] Run Barra Half Marathon
+SUMMARY:[TBC] Run Barra Half Marathon
 LOCATION:Oldmeldrum
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -314,38 +313,36 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64fb1263-6749-5706-89ae-db19ce8d9e4d@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:[CHECK] Edinburgh Half Marathon
+SUMMARY:Edinburgh Half Marathon
 LOCATION:Edinburgh
-DESCRIPTION:Listed — not independently verified\nCheck registration and s
- tart time before travel.\nSource: https://www.edinburghmarathon.com/\nDate
-  reference: https://13milers.com/races/scotland
+DESCRIPTION:Official date confirmed\; start 08:00.\nVerified 14 December 20
+ 26.\nSource: https://www.edinburghmarathon.com/
 URL:https://www.edinburghmarathon.com/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7f8a6841-0bbc-511f-8e55-22a5bae6cc1b@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:[CHECK] Edinburgh Marathon
+SUMMARY:Edinburgh Marathon
 LOCATION:Edinburgh
-DESCRIPTION:Listed — not independently verified\nCheck registration and s
- tart time before travel.\nSource: https://www.edinburghmarathon.com/\nDate
-  reference: https://13milers.com/races/scotland
+DESCRIPTION:Official date confirmed\; start 10:00.\nVerified 14 December 20
+ 26.\nSource: https://www.edinburghmarathon.com/
 URL:https://www.edinburghmarathon.com/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7481c20-cc21-5a28-8602-c793f7a0aad4@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:[CHECK] Mull of Kintyre Half Marathon
+SUMMARY:[TBC] Mull of Kintyre Half Marathon
 LOCATION:Campbeltown
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -356,10 +353,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:86f188d5-0e4c-5fe6-ae42-7ac5bb824ef8@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
-SUMMARY:[CHECK] Mhor 84 10K
+SUMMARY:[TBC] Mhor 84 10K
 LOCATION:Balquhidder
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -370,10 +367,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a7d7c9ef-a153-5f80-81ae-4c6e78908f4b@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:[CHECK] Isle of Skye Half Marathon
+SUMMARY:[TBC] Isle of Skye Half Marathon
 LOCATION:Portree
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -384,10 +381,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc500443-8bc3-5437-ac54-3cbed03a5a8d@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
-SUMMARY:[CHECK] Roon the Toon 10K
+SUMMARY:[TBC] Roon the Toon 10K
 LOCATION:Kilmarnock
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -398,10 +395,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fa7063a-f511-5dd9-aee5-d40a2459b3a4@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
-SUMMARY:[CHECK] Sunset Running Festival
+SUMMARY:[TBC] Sunset Running Festival
 LOCATION:Edinburgh
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -412,10 +409,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c5a7a44-52c8-599e-ac18-85770783bfff@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
-SUMMARY:[CHECK] Men’s and Women’s 10K
+SUMMARY:[TBC] Men’s and Women’s 10K
 LOCATION:Glasgow
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -426,10 +423,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9c9cff05-d646-5855-9f19-a6f953488eac@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
-SUMMARY:[CHECK] Great Glen Ultra
+SUMMARY:[TBC] Great Glen Ultra
 LOCATION:Fort William
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -440,10 +437,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4efa176b-4095-5fc9-8100-d02ce44caf44@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
-SUMMARY:[CHECK] Aberdeen Marathon and Half Marathon
+SUMMARY:[TBC] Aberdeen Marathon and Half Marathon
 LOCATION:Aberdeen
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -454,10 +451,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:474608cf-85f7-5dc9-bdbb-c4983330a4c0@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
-SUMMARY:[CHECK] Callendar House Half Marathon
+SUMMARY:[TBC] Callendar House Half Marathon
 LOCATION:Falkirk
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -468,10 +465,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2946976d-d6c1-5961-870e-d7bbba46371e@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
-SUMMARY:[CHECK] 3 Islands Marathon
+SUMMARY:[TBC] 3 Islands Marathon
 LOCATION:Lochboisdale
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -482,10 +479,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fb905aa6-d0ed-5495-a8e5-03c2ce893ff5@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
-SUMMARY:[CHECK] Isle of Mull Half Marathon
+SUMMARY:[TBC] Isle of Mull Half Marathon
 LOCATION:Craignure
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -496,10 +493,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b665756-366f-5c02-b76a-fc717ef57cfe@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
-SUMMARY:[CHECK] Scottish Half Marathon and 10K
+SUMMARY:[TBC] Scottish Half Marathon and 10K
 LOCATION:Musselburgh
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -510,10 +507,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19caa0b1-0d82-53c9-8fcf-d608eb926740@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
-SUMMARY:[CHECK] North Lanarkshire Half Marathon
+SUMMARY:[TBC] North Lanarkshire Half Marathon
 LOCATION:Motherwell
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -538,10 +535,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e51194f8-5763-5a04-9909-83464e8021d9@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
-SUMMARY:[CHECK] Kirkcaldy Parks Half Marathon
+SUMMARY:[TBC] Kirkcaldy Parks Half Marathon
 LOCATION:Kirkcaldy
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -552,10 +549,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a73b027f-8a7a-5f67-841e-a8f970bbfe63@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
-SUMMARY:[CHECK] Glencoe Marathon and Half Marathon
+SUMMARY:[TBC] Glencoe Marathon and Half Marathon
 LOCATION:Glencoe
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -580,10 +577,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c00fb653-f1b8-54c5-a6a6-067388ece1e7@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
-SUMMARY:[CHECK] Dumfries Half Marathon
+SUMMARY:[TBC] Dumfries Half Marathon
 LOCATION:Dumfries
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -594,10 +591,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:58d7995b-6ea2-5026-a9ab-0b90681984be@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
-SUMMARY:[CHECK] East Neuk 10K
+SUMMARY:[TBC] East Neuk 10K
 LOCATION:Anstruther
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -608,10 +605,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c5a7a44-52c8-599e-ac18-85770783bfff@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
-SUMMARY:[CHECK] Men’s and Women’s 10K
+SUMMARY:[TBC] Men’s and Women’s 10K
 LOCATION:Edinburgh
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -622,10 +619,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d8b017da-50dc-56fe-85ee-8457754cf472@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
-SUMMARY:[CHECK] Kelpies Half Marathon
+SUMMARY:[TBC] Kelpies Half Marathon
 LOCATION:Falkirk
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -636,10 +633,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e5ff6d0e-f473-56a8-8d4d-ee7957fe0a65@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
-SUMMARY:[CHECK] Ochil Ultra 30 Mile
+SUMMARY:[TBC] Ochil Ultra 30 Mile
 LOCATION:Auchterarder
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -650,10 +647,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:260221c9-b1ec-59ea-b54e-26f4bfd3abfd@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
-SUMMARY:[CHECK] Water of Leith Half Marathon
+SUMMARY:[TBC] Water of Leith Half Marathon
 LOCATION:Edinburgh
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -664,10 +661,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a82e189b-bed8-5f7e-9e3c-8ec6799f1006@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:[CHECK] Linlithgow 10K
+SUMMARY:[TBC] Linlithgow 10K
 LOCATION:Linlithgow
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -678,10 +675,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:583758cb-caf2-59c1-8e22-bc68b5ea9953@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:[CHECK] Loch Ness Marathon and River Ness 10K
+SUMMARY:[TBC] Loch Ness Marathon and River Ness 10K
 LOCATION:Inverness
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://www.lochnessmarathon.com/\nDate 
@@ -692,10 +689,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d7ff88b6-dc6d-57c8-874e-d85eef7f3d19@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:[CHECK] Ochil Ultra
+SUMMARY:[TBC] Ochil Ultra
 LOCATION:Stirling
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -706,24 +703,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7eb11e6a-041a-5d31-a2a1-89e695bd8648@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
-SUMMARY:[CHECK] Great Scottish Run Half Marathon and 10K
+SUMMARY:Great Scottish Run Half Marathon and 10K
 LOCATION:Glasgow
-DESCRIPTION:Listed — not independently verified\nCheck registration and s
- tart time before travel.\nSource: https://www.greatrun.org/\nDate referenc
- e: https://13milers.com/races/scotland
-URL:https://www.greatrun.org/
-STATUS:TENTATIVE
+DESCRIPTION:Official date confirmed\; entries open.\nVerified 14 December 2
+ 026.\nSource: https://www.greatrun.org/events/great-scottish-run/
+URL:https://www.greatrun.org/events/great-scottish-run/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:927afc0d-0a5c-5f29-a647-332467fe88fe@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
-SUMMARY:[CHECK] Brodie Castle 10K
+SUMMARY:[TBC] Brodie Castle 10K
 LOCATION:Brodie
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -734,10 +730,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:65adc858-7d9d-5f83-be83-10635ea4ce4c@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271024
-SUMMARY:[CHECK] Jedburgh Three Peaks Ultra
+SUMMARY:[TBC] Jedburgh Three Peaks Ultra
 LOCATION:Jedburgh
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -748,10 +744,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2ce0ec8f-3143-55c5-9e8d-9cee9cf4679a@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
-SUMMARY:[CHECK] Dalmeny Halloween Trail Half
+SUMMARY:[TBC] Dalmeny Halloween Trail Half
 LOCATION:South Queensferry
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -762,10 +758,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e86af647-9033-5082-9393-925b943251ed@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
-SUMMARY:[CHECK] Run With the Wind 10K
+SUMMARY:[TBC] Run With the Wind 10K
 LOCATION:Strathaven
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -776,10 +772,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:75ce2323-9b50-553a-94fa-75500482034d@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
-SUMMARY:[CHECK] Glen Ogle 33 Ultra
+SUMMARY:[TBC] Glen Ogle 33 Ultra
 LOCATION:Killin
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
@@ -790,16 +786,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acf95749-1dcd-515c-bf45-a1707ee54973@running-calendar
-DTSTAMP:20261211T110000Z
+DTSTAMP:20261214T094925Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
-SUMMARY:[CHECK] Jimmy Irvine Bella 10K
+SUMMARY:[TBC] Jimmy Irvine Bella 10K
 LOCATION:Glasgow
 DESCRIPTION:Listed — not independently verified\nCheck registration and s
  tart time before travel.\nSource: https://13milers.com/races/scotland\nDat
  e reference: https://13milers.com/races/scotland
 URL:https://13milers.com/races/scotland
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ced676c5-0871-5521-9831-afaafa946dd0@running-calendar
+DTSTAMP:20261214T094925Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Edinburgh Marathon Festival 5K
+LOCATION:Edinburgh
+DESCRIPTION:Official date confirmed\; start 11:00.\nSource: https://www.edi
+ nburghmarathon.com/
+URL:https://www.edinburghmarathon.com/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
